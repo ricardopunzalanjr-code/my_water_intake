@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "300044662686",
+    "project_id": "my-water-intake-9a891",
+    "storage_bucket": "my-water-intake-9a891.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:300044662686:android:8ba84dae3e18daed33488f",
+        "android_client_info": {
+          "package_name": "com.example.mywaterintake"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnEeZpODPLgQEDTklnBlAp_vgMdCLfycE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
